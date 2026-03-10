@@ -1,0 +1,37 @@
+name: Publish personal homepage
+
+on:
+  push:
+    branches:
+      - master
+      - main
+  schedule:
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: personal-homepage
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: personal-homepage/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Sync content
+        run: npm run sync:content
+
+      - name: Build app
+        run: npm run build

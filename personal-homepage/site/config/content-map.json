@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "file": "几千块的显示器居然模糊、失灵、错位？BetterDisplay，0元拯救Mac外接显示器体验.md",
+      "slug": "betterdisplay-mac-monitor",
+      "summary": "围绕 Mac 外接显示器体验问题，整理 BetterDisplay 的核心价值与使用场景。",
+      "module": "tools",
+      "publishDate": "2025-11-24"
+    },
+    {
+      "file": "X上爆火的Muset AI，我帮你测试了5种神级用法.md",
+      "slug": "muset-ai-use-cases",
+      "summary": "通过多个真实案例拆解 Muset AI 的效率价值、适用人群与内容生产玩法。",
+      "module": "ai",
+      "publishDate": "2025-11-19"
+    },
+    {
+      "file": "【Agent Skill】谁不想有个“专家级”的实习生？Skill让AI助手通才变专家.md",
+      "slug": "agent-skill-expert-intern",
+      "summary": "从 Agent Skill 的角度解释如何把经验方法论沉淀成可复用的能力模块。",
+      "module": "workflow",
+      "publishDate": "2025-12-01"
+    }
+  ]
+}
