@@ -22,5 +22,13 @@
     "publishDate": "2025-12-01",
     "sourceFile": "【Agent Skill】谁不想有个“专家级”的实习生？Skill让AI助手通才变专家.md",
     "module": "workflow"
+  },
+  {
+    "slug": "anti-binding-agent-digital-life",
+    "title": "反绑定！掌控自己Agent数字生命的5条必做！",
+    "category": "创作与自动化工作流",
+    "publishDate": "2026-06-08",
+    "sourceFile": "obsidian/反绑定！掌控自己Agent数字生命的5条必做！.md",
+    "module": "workflow"
   }
 ]

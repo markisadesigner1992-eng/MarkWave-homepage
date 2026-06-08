@@ -20,6 +20,13 @@
       "summary": "从 Agent Skill 的角度解释如何把经验方法论沉淀成可复用的能力模块。",
       "module": "workflow",
       "publishDate": "2025-12-01"
+    },
+    {
+      "file": "obsidian/反绑定！掌控自己Agent数字生命的5条必做！.md",
+      "slug": "anti-binding-agent-digital-life",
+      "summary": "从平台绑定、记忆迁移和工作流底座三个层面，拆解为什么 Agent 需要反绑定，才能真正掌控自己的数字生命。",
+      "module": "workflow",
+      "publishDate": "2026-06-08"
     }
   ]
 }
